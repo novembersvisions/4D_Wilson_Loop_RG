@@ -49,7 +49,7 @@ and consequently the identity `eq:boundary-change-identity` holds.
 * `BoundaryChangeConstants.Holds.integral_eq`: `eq:boundary-change-identity`.
 * `MinimiserConstants.IsOldTestsConstants.exists_isBoundaryChangeConstants`: the proposition,
   from (i) (`exists_normBoundaryFieldLe`, `sorry`: `lem:localised-background`), (ii)
-  (`exists_isDiffeomorphOn_boundaryChange`, `sorry`) and the comparison of the tests of the
+  (`exists_isDiffeomorphOn_boundaryChange`) and the comparison of the tests of the
   deviation (`BoundaryChangeConstants.deviationEqOrLe_of_normBoundaryFieldLe`, `sorry`).
 
 ## Implementation notes
